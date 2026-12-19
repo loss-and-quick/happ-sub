@@ -4,29 +4,29 @@
 //! reproduces only as far as its request profile ([`crate::incy_request`]).
 
 /// Happ release whose identity this crate reproduces.
-pub const HAPP_VERSION: &str = "4.11.2";
+pub const HAPP_VERSION: &str = "4.13.0";
 /// Android `versionCode` of the release.
-pub const HAPP_VERSION_CODE: u32 = 1751;
+pub const HAPP_VERSION_CODE: u32 = 1773;
 /// Build stamp Happ embeds in its User-Agent.
-pub const HAPP_UA_BUILD_STAMP: &str = "1794811866183";
+pub const HAPP_UA_BUILD_STAMP: &str = "1795758830167";
 /// Two-digit tail Happ appends to its User-Agent.
-pub const HAPP_UA_SUFFIX: &str = "11";
+pub const HAPP_UA_SUFFIX: &str = "47";
 
 /// Happ desktop release whose identity this crate reproduces (observed in `Happ.linux.x64.deb`).
-pub const HAPP_DESKTOP_VERSION: &str = "4.8.3";
+pub const HAPP_DESKTOP_VERSION: &str = "4.8.17";
 /// Build stamp Happ desktop embeds in its User-Agent (`YYMMDDHHmm` in UTC+3).
-pub const HAPP_DESKTOP_UA_BUILD_STAMP: &str = "2611171047";
+pub const HAPP_DESKTOP_UA_BUILD_STAMP: &str = "2612041646";
 /// Two-digit tail Happ desktop appends to its User-Agent.
-pub const HAPP_DESKTOP_UA_SUFFIX: &str = "14";
+pub const HAPP_DESKTOP_UA_SUFFIX: &str = "96";
 /// Happ desktop package bundle identifier for Linux (`su.happ.desktop.linux`).
 pub const HAPP_DESKTOP_BUNDLE_ID_LINUX: &str = "su.happ.desktop.linux";
 /// Happ API version sent in `X-API-Version`.
 pub const HAPP_API_VERSION: &str = "1.0";
 
 /// Incy release whose identity this crate reproduces.
-pub const INCY_VERSION: &str = "4.0.3";
+pub const INCY_VERSION: &str = "4.0.7";
 /// Android `versionCode` of that release.
-pub const INCY_VERSION_CODE: u32 = 403;
+pub const INCY_VERSION_CODE: u32 = 407;
 
 /// Incy desktop release whose identity this crate reproduces (observed in `incy-linux-x64-portable.zip`).
-pub const INCY_DESKTOP_VERSION: &str = "3.9.1";
+pub const INCY_DESKTOP_VERSION: &str = "3.9.11";
